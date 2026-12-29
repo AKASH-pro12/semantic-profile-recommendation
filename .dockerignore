@@ -1,0 +1,33 @@
+# Version control and local environments
+.git
+.gitignore
+.gitattributes
+venv
+.venv
+env
+
+# Secrets (never bake into images)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Large local data / artifacts (mounted or downloaded at runtime)
+data/
+artifacts/
+
+# Notebooks and development files
+notebooks/
+requirements-dev.txt
+
+# Caches and OS clutter
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

@@ -6,9 +6,11 @@ env/
 # Environment variables
 .env
 .env.*
+!.env.example
 
-# Data files
+# Data and generated ML artifacts
 data/
+artifacts/
 
 # Python cache
 __pycache__/

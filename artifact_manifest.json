@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "embedding_optimization": {
+    "method": "deduplicated_by_clean_interests_float16",
+    "original_shape": [
+      100000,
+      384
+    ],
+    "original_dtype": "float32",
+    "original_bytes": 153600128,
+    "original_sha256": "d2c97e5ea364c06aad8129ad0c66317868c2452b8a5c17b58da19c46c7dd120a",
+    "optimized_shape": [
+      49343,
+      384
+    ],
+    "optimized_dtype": "float16",
+    "row_map_dtype": "int32",
+    "npz_storage": "uncompressed",
+    "max_elementwise_diff": 0.00012028217315673828
+  },
+  "artifacts": [
+    {
+      "filename": "clean_users.csv",
+      "size_bytes": 7002225,
+      "sha256": "aa793d5c3f35c6c914d55d0a9f22a6a3ea821b0df46632b7dc9b88dd742ff8c4"
+    },
+    {
+      "filename": "random_forest_model.pkl",
+      "size_bytes": 1058153,
+      "sha256": "bac3aae723015dc3d4acd260699c8bdc3b21230fbc02f185989941d6f52b7055"
+    },
+    {
+      "filename": "user_embeddings_dedup_f16.npz",
+      "size_bytes": 38295956,
+      "sha256": "72765f57cb88bd477cd58fe6af9c021e92c871d6e091e88ddfb72284345f1265"
+    }
+  ]
+}
